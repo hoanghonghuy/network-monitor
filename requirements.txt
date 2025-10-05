@@ -1,0 +1,6 @@
+# requirements.txt
+psutil
+customtkinter
+pywin32
+pystray
+Pillow
