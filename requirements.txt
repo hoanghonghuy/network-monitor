@@ -1,6 +1,11 @@
 # requirements.txt
-psutil
+# Thư viện cho Widget
 customtkinter
+psutil
 pywin32
-pystray
 Pillow
+pystray
+
+# Thư viện cho Dashboard
+textual
+textual-plotext
