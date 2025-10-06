@@ -1,11 +1,14 @@
 # requirements.txt
-# Thư viện cho Widget
-customtkinter
-psutil
-pywin32
-Pillow
-pystray
+# File này liệt kê tất cả các thư viện Python cần thiết cho dự án.
+# Chạy lệnh 'pip install -r requirements.txt' để cài đặt tất cả.
 
-# Thư viện cho Dashboard
-textual
-textual-plotext
+# --- Thư viện cho Widget (GUI) ---
+customtkinter   # Framework chính để xây dựng giao diện widget
+psutil          # Lấy thông tin hệ thống (tốc độ mạng, CPU, RAM)
+pywin32         # Tương tác với các API của Windows (cần cho pystray và thuộc tính cửa sổ)
+Pillow          # Xử lý file ảnh cho icon (phụ thuộc của pystray)
+pystray         # Tạo và quản lý icon trên system tray
+
+# --- Thư viện cho Dashboard (TUI - Giao diện Terminal) ---
+textual         # Framework chính để xây dựng giao diện trong terminal
+textual-plotext # Plugin cho Textual để vẽ biểu đồ
