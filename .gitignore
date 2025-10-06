@@ -1,5 +1,3 @@
-#### --- FILE: .gitignore ---
-```gitignore
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.pyc
@@ -67,5 +65,8 @@ venv.bak/
 *.njsproj
 *.sln
 
-
+# --- Application Generated Files ---
+# Bỏ qua các file được tạo ra bởi ứng dụng trong quá trình chạy.
 network_usage.db
+src/network_speed_widget/config.json
+*.log
