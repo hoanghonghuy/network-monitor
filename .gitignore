@@ -66,3 +66,6 @@ venv.bak/
 *.ntvs*
 *.njsproj
 *.sln
+
+
+network_usage.db
